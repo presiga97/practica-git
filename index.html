@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="js/jquery.js"></script>
+    <script src="js/semantic.js"></script>
+    <link rel="stylesheet" href="css/semantic.css">
+    <link rel="stylesheet" href="css/estilo.css">
+    <title>insertar usuarios</title>
+</head>
+
+<body>
+    <div class="ui container">
+        <br>
+        <h1 class="hh1">formulario de insertar usuario</h1>
+        <form action="insertaru.php" class="ui form" method="post">
+            <div class="two fields">
+                <div class="field">
+                    <div class="ui pointing below label">
+                        <label for="">nombre(s)</label>
+                    </div>
+                    <div class="ui left icon input">
+                        <input type="text" name="nombre" id="" placeholder="ingrese su nombre">
+                        <i class=" user icon"></i>
+                    </div>
+                </div>
+                <div class="field">
+                    <div class="ui pointing below label">
+                        <label for="">Apellido</label>
+                    </div>
+                    <div class="ui left icon input">
+                        <input type="text" name="apellido" id="" placeholder="ingrese su Apellido">
+                        <i class=" user icon"></i>
+                    </div>
+                     </div>
+            </div>
+            <div class="two fields">
+                <div class="field">
+                    <div class="ui pointing below label">
+                        <label for="">Edad</label>
+                    </div>
+                    <div class="ui left icon input">
+                        <input type="text" name="edad" id="" placeholder="ingrese su Edad">
+                        <i class=" user icon"></i>
+                    </div>
+                </div>
+                <div class="field">
+                    <div class="ui pointing below label">
+                        <label for="">Direccion</label>
+                    </div>
+                    <div class="ui left icon input">
+                        <input type="text" name="direccion" id="" placeholder="ingrese su Direccion">
+                        <i class=" home icon"></i>
+                    </div>
+                     </div>
+            </div>
+            <div class="two fields">
+                <div class="field">
+                    <div class="ui pointing below label">
+                        <label for="">Telefono</label>
+                    </div>
+                    <div class="ui left icon input">
+                        <input type="number" name="telefono" id="" placeholder="ingrese su Telefono">
+                        <i class=" phone icon"></i>
+                    </div>
+                </div>
+                <div class="field">
+                    <div class="ui pointing below label">
+                        <label for="">correo</label>
+                    </div>
+                    <div class="ui left icon input">
+                        <input type="text" name="correo" id="" placeholder="ingrese su Correo">
+                        <i class=" at icon"></i>
+                    </div>
+                     </div>
+            </div>
+            <input 
+         type="submit" name="btn_insertar" class="ui inverted green  button boton"/>
+        </form>
+    </div>
+</body>
+
+</html>
